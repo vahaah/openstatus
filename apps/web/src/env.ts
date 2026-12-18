@@ -9,6 +9,7 @@ export const env = createEnv({
     TINYBIRD_URL: z.string().default("https://api.tinybird.co"),
     TINYBIRD_NOOP: z.stringbool().catch(false),
     RESEND_API_KEY: z.string().min(1),
+    EMAIL_FROM: z.string().optional(),
     STRIPE_WEBHOOK_SECRET_KEY: z.string(),
     UNKEY_TOKEN: z.string(),
     UNKEY_API_ID: z.string(),
@@ -29,6 +30,7 @@ export const env = createEnv({
     TINYBIRD_URL: process.env.TINYBIRD_URL,
     TINYBIRD_NOOP: process.env.TINYBIRD_NOOP,
     RESEND_API_KEY: process.env.RESEND_API_KEY,
+    EMAIL_FROM: process.env.EMAIL_FROM,
     NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY:
       process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY,
     STRIPE_WEBHOOK_SECRET_KEY: process.env.STRIPE_WEBHOOK_SECRET_KEY,

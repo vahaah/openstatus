@@ -192,6 +192,8 @@ DATABASE_AUTH_TOKEN=basic:token
 
 # Email
 RESEND_API_KEY=test
+# Optional. Sender on a domain verified in your Resend account.
+# EMAIL_FROM="openstatus <noreply@status.example.com>"
 ```
 
 ### Optional Services

@@ -74,6 +74,7 @@
         "DATABASE_AUTH_TOKEN",
         "NODE_ENV",
         "RESEND_API_KEY",
+        "EMAIL_FROM",
         "CRON_SECRET"
       ]
     },

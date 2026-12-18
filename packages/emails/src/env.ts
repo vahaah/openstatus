@@ -2,9 +2,10 @@ import { createEnv } from "@t3-oss/env-core";
 import { z } from "zod";
 
 /**
- * `NODE_ENV` is read through this alias rather than as a literal
- * `process.env.NODE_ENV` member access, which some bundlers fold into a
- * build-time string; the alias keeps it a runtime value.
+ * `NODE_ENV` and `EMAIL_FROM` are read through this alias rather than as a
+ * literal `process.env.*` member access, which some bundlers fold into a
+ * build-time string; the alias keeps them runtime values. Self-hosted images
+ * bake placeholders at build and override them from `.env.docker` at runtime.
  */
 const processEnv: Record<string, string | undefined> = process.env;
 
@@ -16,7 +17,7 @@ export const env = createEnv({
   },
   runtimeEnv: {
     RESEND_API_KEY: process.env.RESEND_API_KEY,
-    EMAIL_FROM: process.env.EMAIL_FROM,
+    EMAIL_FROM: processEnv.EMAIL_FROM,
     NODE_ENV: processEnv.NODE_ENV,
   },
 });

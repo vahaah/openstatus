@@ -33,6 +33,7 @@ x-common-variables: &common-env # Database Configuration
 
   # Email Service
   RESEND_API_KEY: ${RESEND_API_KEY:-}
+  EMAIL_FROM: ${EMAIL_FROM:-}
 
   # Analytics (Optional)
   TINY_BIRD_API_KEY: ${TINY_BIRD_API_KEY:-}

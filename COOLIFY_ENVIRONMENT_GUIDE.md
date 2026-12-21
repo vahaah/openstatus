@@ -36,6 +36,8 @@ SELF_HOST=true
 ### **Email Service (Required for Login)**
 ```bash
 RESEND_API_KEY=re_your_resend_api_key_here
+# Optional sender on a domain verified in your Resend account
+# EMAIL_FROM="openstatus <noreply@status.example.com>"
 ```
 
 ## 🔧 Optional Environment Variables
@@ -141,7 +143,7 @@ WORKSPACES_HIDE_URL=false
 ### **Variable Categories in Coolify UI**
 - **Database**: `DATABASE_URL`, `DATABASE_AUTH_TOKEN`
 - **Authentication**: `AUTH_SECRET`, `NEXT_PUBLIC_URL`, `SELF_HOST`
-- **Email**: `RESEND_API_KEY`
+- **Email**: `RESEND_API_KEY`, `EMAIL_FROM`
 - **Analytics**: `TINY_BIRD_API_KEY`, `TINYBIRD_URL`
 - **OAuth**: `AUTH_GITHUB_*`, `AUTH_GOOGLE_*`
 - **Queue**: `UPSTASH_*`
